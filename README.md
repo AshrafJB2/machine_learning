@@ -18,6 +18,7 @@ numpy/
   Linear_Regression_Gradient_Descent.py
 pytorch/
   LinearRegression_pytorch.py
+  BinaryClassification.py
 src/
   machine_learning/
 ```
