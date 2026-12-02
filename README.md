@@ -19,6 +19,9 @@ numpy/
 pytorch/
   LinearRegression_pytorch.py
   BinaryClassification.py
+FashionMNIST/
+  FashionMNIST.py  # CNN training example using torchvision's FashionMNIST dataset
+  FashionMNIST.ipynb
 src/
   machine_learning/
 ```
@@ -29,6 +32,7 @@ src/
 - **scikit-learn:** preprocessing, model selection, and evaluation
 - **XGBoost:** gradient-boosted classification
 - **PyTorch:** tensors, automatic differentiation, and neural-network training
+- **Torchvision:** FashionMNIST dataset loading and image transforms
 - **Pandas/Matplotlib:** data loading, analysis, and visualization
 
 ## Getting Started
@@ -45,7 +49,7 @@ uv sync
 
 # Verify the setup
 python --version
-python -c "import numpy, sklearn, torch, pandas; print('Environment ready')"
+python -c "import numpy, sklearn, torch, torchvision, pandas; print('Environment ready')"
 ```
 
 If `uv` is not installed, install it first, then run `uv sync`.
@@ -62,9 +66,16 @@ python numpy\Linear_Regression_Gradient_Descent.py
 # PyTorch linear regression
 python pytorch\LinearRegression_pytorch.py
 
+# FashionMNIST convolutional neural network
+python FashionMNIST\FashionMNIST.py
+
 # Kaggle Titanic classification
 python kaggle\titanic.py
 ```
+
+The FashionMNIST example downloads the dataset to `.data/` and trains a small
+convolutional neural network for three epochs. Run it from the repository root
+so the dataset is stored there.
 
 The Titanic script trains an XGBoost classifier and writes a submission file to
 `data/gender_submission.csv`.
